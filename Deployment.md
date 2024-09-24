@@ -1,6 +1,6 @@
 ## Create the zone
 ```
-triton instance create --name=shinyapps-001 --network=zones webproject z1-standard
+triton instance create --name=shinyapps-001 --network=zones webproject z1-large
 ssh shinyapps-001
 ```
 ## Install Node 10 and create SSH key for github
